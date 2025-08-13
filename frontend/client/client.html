@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>个人信息填写</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./client.css">
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <div class="main rounded-3">
+        <div class="info">
+            <form class="fo">
+                <span class="h3 d-flex">基本信息</span>
+                <div class="mb-3">
+                    <label for="formGroupExampleInput2" class="form-label">用户名</label>
+                    <input type="text" class="form-control nickname" id="formGroupExampleInput2" placeholder="请输入昵称">
+                </div>
+                <button type="submit" class="btn btn-primary save">保存</button>
+            </form>
+        </div>
+        <div class="user-img">
+            <div class="p-3 rounded-3 title">
+                头像
+            </div>
+            <img src="" alt="头像" class="avatar">
+            <div class="mb-3">
+                <label for="formFile" class="form-label bg-secondary text-white p-2 rounded d-inline-block">更换头像</label>
+                <input class="form-control c-img" type="file" id="formFile">
+            </div>
+        </div>
+    </div>
+
+    <!-- 提示框 -->
+     <div class="toast align-items-center text-bg-success border-0 position-fixed top-0 start-50 translate-middle-x" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay=1500>
+        <div class="d-flex ">
+            <div class="toast-body">
+            </div>
+            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+    </div>
+    <script src="./client.js"></script>
+</body>
+</html>

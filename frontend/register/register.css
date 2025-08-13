@@ -1,0 +1,42 @@
+body{
+    background-color: lightgray;
+    color: black;
+    font-family: "宋体";
+    /* background:url(../../../img/三体智子8k动漫壁纸7680x4320_图片编号320045_壁纸网.jpeg) no-repeat;
+    background-size: cover; */
+}
+.container{
+    width:30%;
+    height:400px;
+    margin:200px auto;
+    background:linear-gradient(to right bottom, #87ceeb, #b0e0e6);
+    border-radius: 10px;
+    box-shadow: 2px 5px 5px 2px gray;
+    text-align: center;
+    padding:20px;
+    position: relative;
+    opacity:0.8;
+}
+.center{
+    margin-bottom:30px;
+    font-family: "黑体";
+}
+.password,.name{
+    margin-bottom:20px;
+}
+.btn{
+    margin-top: 30px;
+}
+.to_login{
+    display:inline-block;
+    position:absolute;
+    right:60px;
+    bottom:45px;
+}
+.to_login span:hover{
+    text-decoration: underline;
+    cursor:pointer;
+}
+.to_login span:active{
+    color: brown;
+}

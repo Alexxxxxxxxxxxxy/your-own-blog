@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录界面</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./register.css">
+  </head>
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <div class="container">
+        <h1 class="center">注册页面</h1>
+
+        <!-- 表单 -->
+        <form>
+            <!-- 用户名 -->
+            <div class="row g-3 align-items-center name">
+                <div class="col-2">
+                    <label for="inputname" class="col-form-label">用户名</label>
+                </div>
+                <div class="col-auto">
+                    <input type="text" id="inputname" class="form-control">
+                </div>
+                <div class="col-auto">
+                    <span id="inputnameHelpInline" class="form-text">
+                    长度为4-10的用户名
+                    </span>
+                </div>
+            </div>
+
+            <!-- 密码 -->
+            <div class="row g-3 align-items-center password">
+                <div class="col-2">
+                    <label for="inputPassword6" class="col-form-label">密码</label>
+                </div>
+                <div class="col-auto">
+                    <input type="password" id="inputPassword6" class="form-control" aria-describedby="passwordHelpInline">
+                </div>
+                <div class="col-auto">
+                    <span id="passwordHelpInline" class="form-text">
+                    长度为8-20的密码
+                    </span>
+                </div>
+            </div>
+
+            <div class="row g-3 align-items-center password2">
+                <div class="col-2">
+                    <label for="inputPassword7" class="col-form-label">确认密码</label>
+                </div>
+                <div class="col-auto">
+                    <input type="password" id="inputPassword7" class="form-control" aria-describedby="passwordHelpInline">
+                </div>
+                <div class="col-auto">
+                    <span id="passwordHelpInline" class="form-text">
+                    确认密码
+                    </span>
+                </div>
+            </div>
+
+            <!-- 提交按钮 -->
+             <div class="col-auto">
+                <button type="submit" class="btn btn-primary mb-3 regiSter">注册</button>
+            </div>
+        </form>
+
+        <!-- 跳转到登录页面 -->
+         <div class="p-3 to_login">
+            <span class="fw-bold login">登录</span>
+         </div>
+    </div>
+
+    <!-- 提示框 -->
+    <div class="toast align-items-center border-0 position-absolute top-0 start-50 translate-middle-x" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="2000">
+        <div class="d-flex">
+            <div class="toast-body">
+            </div>
+            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+    </div>
+    <script src="./register.js"></script>
+</body>
+</html>

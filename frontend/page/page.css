@@ -1,0 +1,302 @@
+body{
+    background-color: #ccd5de;
+    font-family: "宋体";
+    height:auto;
+}
+
+/* 头部信息行 */
+.head{
+    width:100%;
+    height:50px;
+    text-align: right;
+    padding-right:20px;
+    padding-top:10px;
+    background-color: white;
+    position:fixed;
+    top:0px;
+    left:0px;
+    z-index:1;
+}
+.head img{
+    width: 30px;
+    height: 30px;
+    border-radius: 3px;
+}
+.client{
+    max-width:150px;
+    background:url("../../../img/用户.png") no-repeat 0px -1.5px;
+    background-size: 19px 19px;
+    padding-left: 20px;
+}
+.head span{
+    margin:0 10px;
+    height:100%;
+    text-align: center;
+}
+.head span:not(:first-child):hover{
+    text-decoration: underline;
+    cursor:pointer;
+}
+.head hr{
+    color: brown;
+    background-color: brown;
+    height: 3px;
+    border: 2px solid brown;
+    margin-top:8px;
+}
+
+/* 左侧菜单栏 */
+.menu{
+    position: fixed;
+    top:53px;
+    left:0px;
+    width:200px;
+    height:895px;
+    background-color: white;
+    border-radius: 3px;
+}
+.menu-top{
+    height:40%;
+    width:100%;
+    display:flex;
+    align-items:center;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: #9bacc7;
+    color: #e1e4ea;
+}
+.menu-top span{
+    font-size: 22px;
+}
+.menu-main{
+    height:70%;
+    background-color: #9bacc7;
+    color: #e1e4ea;
+    border-radius: 3px;
+}
+.menu-main span{
+    margin-bottom:10px;
+    font-size: 20px;
+    width:100%;
+    height:50px;
+    display:flex;
+    text-align: center;
+    justify-content:center;
+    padding-top: 10px;
+    border-radius: 3px;
+}
+.menu-main span:hover{
+    background-color:#5575a9;
+    cursor: pointer;
+    color: black;
+}
+.menu hr{
+    height:3px;
+    background-color: #e1e4ea;
+    color:#e1e4ea;
+    border:1px solid #e1e4ea;
+    margin: 0;
+}
+.menu-page {
+    width: 30px;
+    height: 30px;
+    display: inline-block;
+    background-color: white;
+    mask-image: url("http://127.0.0.1:3007/uploads/covers/platform.svg");    
+    /* 其他属性保持不变 */
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-origin: content-box;
+    mask-size: contain;
+}
+.active{
+    background-color:#5575a9;
+    color:black;
+}
+.a{
+    background-color: black;
+}
+
+/* 中间筛选 */
+.filter{
+    position:fixed;
+    background-color: white;
+    top:60px;
+    left:250px;
+    width:1300px;
+    height:250px;
+    border-radius: 5px;
+    box-shadow: 5px 2px 5px 2px darkgray;
+    padding:20px;
+    z-index:1;
+}
+.filter h2{
+    height:40px;
+    width:100%;
+}
+.filter hr{
+    margin: 20px 0;
+    height:3px;
+    background-color: black;
+    color:black;
+    border:1px solid black;
+}
+.filter .channel{
+    margin: 20px 0;
+}
+
+/* 文章区域 */
+.article{
+    position: relative;
+    width:1300px;
+    min-height:600px;
+    background-color: white;
+    margin-left: 250px;
+    margin-top: 330px;
+    border-radius: 5px;
+    box-shadow: 5px 2px 5px 2px darkgray;
+    padding:20px;
+    z-index: 0;
+}
+.article .btn-list{
+    width:100%;
+    min-height:50px;
+    position:relative;
+    margin-bottom:0;
+    display: flex;
+    align-items: center;
+}
+.article .btn-list div,.btn-list span{
+    display: inline-block;
+    margin:0 10px;
+}
+.left, .right{
+    width:30px;
+    height:30px;
+    border:1px solid black;
+    border-radius: 3px;
+    text-align: center;
+}
+.article .btn-list .right:hover,.article .btn-list .left:hover{
+    background-color: darkgray;
+    cursor: pointer;
+}
+
+/* 文章主体部分 */
+.article .main{
+    width: 100%;
+    min-height:500px;
+}
+.article .main table{
+    width: 100%;
+    /* border:1px solid black; */
+    border-collapse: collapse;
+}
+.article .main th, .article .main td{
+    /* border: 1px solid black; */
+    text-align: left;
+}
+.article .main table tbody td img{
+    width:150px;
+    height:150px;
+}
+.article .main table tbody .img{
+    width:180px;
+    padding:5px;
+    text-align: center;
+}
+.status{
+    width:70px;
+    height:20px;
+    border-radius: 3px;
+}
+.act li{
+    list-style: none;
+    width: 20px;
+    height:20px;
+    display:inline-block;
+}
+.act li:first-child {
+    background:url("../../../img/创作.png") no-repeat 0px 0px;
+    background-size: 20px 20px;
+}
+.act li:last-child{
+    background: url("../../../img/删除.png") no-repeat 0px 0px;
+    background-size: 20px 20px;
+}
+.act li:first-child:hover, .act li:last-child:hover{
+    border-bottom: 3px solid black;
+    cursor: pointer;
+}
+.pass{
+    background-color: green;
+    color: white;
+}
+.notpass{
+    background-color:  rgba(174, 174, 12, 0.847);
+    color: white;
+}
+
+/* 修改文章内容区域 */
+.edition{
+    position:absolute;
+    padding: 20px;
+    width:1300px;
+    min-height: 1300px;
+    left: 250px;
+    top: 60px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px 2px 5px 2px gray;
+    opacity:0;
+    z-index: -1;
+}
+.edition hr{
+    height:3px;
+    background-color: black;
+    color:black;
+    border:1px solid black;
+}
+.edit-title,.edit-channel,.edit-cover{
+    margin:20px 0;
+}
+.edit-img-select{
+    position: relative;
+    width:150px;
+    height: 150px;
+    border: 1px dashed black;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    margin-left: 50px;
+}
+.edition .edit-cover .edit-img-text{
+    font-size: 50px;
+    width:100%;
+    height:70px;
+    text-align: center;
+}
+.edit-img-text{
+    position: absolute;
+}
+
+.edit-content{
+    width: 100%;
+    min-height:400px;
+    margin-bottom: 20px;
+}
+.edit-img-select img{
+    width:100%;
+    height: 100%;
+}
+
+/* 提交按钮 */
+.edit-btn{
+    position:relative;
+    margin-bottom: 0;
+}
+
+/* 提示框 */
+.toast{
+    z-index: 4;
+}
